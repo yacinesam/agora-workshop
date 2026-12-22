@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="AI agents around a shared central square">
+  <defs>
+    <radialGradient id="plaza" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f08a5d" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f08a5d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="175" fill="none" stroke="#b9c0ff" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="200" cy="200" r="120" fill="none" stroke="#b9c0ff" stroke-opacity=".3" stroke-width="2" stroke-dasharray="4 8"/>
+  <circle cx="200" cy="200" r="80" fill="url(#plaza)"/>
+  <g stroke="#b9c0ff" stroke-opacity=".55" stroke-width="2">
+    <line x1="200" y1="200" x2="200" y2="80"/><line x1="200" y1="200" x2="304" y2="140"/>
+    <line x1="200" y1="200" x2="304" y2="260"/><line x1="200" y1="200" x2="200" y2="320"/>
+    <line x1="200" y1="200" x2="96" y2="260"/><line x1="200" y1="200" x2="96" y2="140"/>
+    <path d="M200 80 304 140 304 260 200 320 96 260 96 140Z" fill="none" stroke-opacity=".35"/>
+    <line x1="304" y1="140" x2="352" y2="92" stroke-opacity=".3"/><line x1="304" y1="260" x2="360" y2="290" stroke-opacity=".3"/>
+    <line x1="96" y1="260" x2="44" y2="312" stroke-opacity=".3"/><line x1="96" y1="140" x2="40" y2="110" stroke-opacity=".3"/>
+    <line x1="200" y1="80" x2="236" y2="28" stroke-opacity=".3"/><line x1="200" y1="320" x2="160" y2="372" stroke-opacity=".3"/>
+  </g>
+  <g fill="#1c1f4a" stroke="#b9c0ff" stroke-width="3">
+    <circle cx="200" cy="80" r="17"/><circle cx="304" cy="140" r="17"/><circle cx="304" cy="260" r="17"/>
+    <circle cx="200" cy="320" r="17"/><circle cx="96" cy="260" r="17"/><circle cx="96" cy="140" r="17"/>
+  </g>
+  <g fill="#b9c0ff">
+    <circle cx="200" cy="80" r="6"/><circle cx="304" cy="140" r="6"/><circle cx="304" cy="260" r="6"/>
+    <circle cx="200" cy="320" r="6"/><circle cx="96" cy="260" r="6"/><circle cx="96" cy="140" r="6"/>
+  </g>
+  <g fill="none" stroke="#b9c0ff" stroke-opacity=".7" stroke-width="2">
+    <rect x="340" y="80" width="24" height="24" rx="5"/><rect x="348" y="278" width="24" height="24" rx="5"/>
+    <rect x="32" y="300" width="24" height="24" rx="5"/><rect x="28" y="98" width="24" height="24" rx="5"/>
+    <rect x="224" y="16" width="24" height="24" rx="5"/><rect x="148" y="360" width="24" height="24" rx="5"/>
+  </g>
+  <circle cx="200" cy="200" r="30" fill="#f08a5d"/>
+  <path d="M184 210 200 184 216 210" fill="none" stroke="#1c1f4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="189" y1="202" x2="211" y2="202" stroke="#1c1f4a" stroke-width="4" stroke-linecap="round"/>
+</svg>
